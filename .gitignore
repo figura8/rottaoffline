@@ -1,0 +1,14 @@
+# ---- Credenziali e segreti: NON committare mai ----
+credentials.json
+secrets.json
+token.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---- Dipendenze (se in futuro si aggiunge package.json) ----
+node_modules/

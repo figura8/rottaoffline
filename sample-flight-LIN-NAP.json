@@ -1,0 +1,1139 @@
+{
+  "source": "opensky-network",
+  "callsign": "ITY1291 ",
+  "icao24": "4caefb",
+  "origin": "LIML",
+  "destination": "LIRN",
+  "firstSeen": 1787415991,
+  "lastSeen": 1787418988,
+  "waypointCount": 161,
+  "points": [
+    {
+      "lat": 45.4448,
+      "lon": 9.2771,
+      "altitude": 0,
+      "speed": 0,
+      "timestampOffsetSeconds": 0
+    },
+    {
+      "lat": 45.4563,
+      "lon": 9.2762,
+      "altitude": 304,
+      "speed": 75.33337714469728,
+      "timestampOffsetSeconds": 17
+    },
+    {
+      "lat": 45.4652,
+      "lon": 9.2753,
+      "altitude": 304,
+      "speed": 70.86578802853374,
+      "timestampOffsetSeconds": 31
+    },
+    {
+      "lat": 45.4668,
+      "lon": 9.2753,
+      "altitude": 304,
+      "speed": 59.303960876959785,
+      "timestampOffsetSeconds": 34
+    },
+    {
+      "lat": 45.4683,
+      "lon": 9.2753,
+      "altitude": 304,
+      "speed": 83.3961949834222,
+      "timestampOffsetSeconds": 36
+    },
+    {
+      "lat": 45.4695,
+      "lon": 9.2754,
+      "altitude": 304,
+      "speed": 66.8307911662085,
+      "timestampOffsetSeconds": 38
+    },
+    {
+      "lat": 45.4723,
+      "lon": 9.2757,
+      "altitude": 609,
+      "speed": 78.0558504067959,
+      "timestampOffsetSeconds": 42
+    },
+    {
+      "lat": 45.4737,
+      "lon": 9.2759,
+      "altitude": 609,
+      "speed": 78.22604182293566,
+      "timestampOffsetSeconds": 44
+    },
+    {
+      "lat": 45.4877,
+      "lon": 9.2783,
+      "altitude": 914,
+      "speed": 71.26972442992046,
+      "timestampOffsetSeconds": 66
+    },
+    {
+      "lat": 45.5048,
+      "lon": 9.2812,
+      "altitude": 1219,
+      "speed": 73.64696430126747,
+      "timestampOffsetSeconds": 92
+    },
+    {
+      "lat": 45.5069,
+      "lon": 9.2816,
+      "altitude": 1219,
+      "speed": 78.52692013205954,
+      "timestampOffsetSeconds": 95
+    },
+    {
+      "lat": 45.5079,
+      "lon": 9.2819,
+      "altitude": 1219,
+      "speed": 113.62592848675253,
+      "timestampOffsetSeconds": 96
+    },
+    {
+      "lat": 45.5097,
+      "lon": 9.2826,
+      "altitude": 1219,
+      "speed": 69.15026160773213,
+      "timestampOffsetSeconds": 99
+    },
+    {
+      "lat": 45.5106,
+      "lon": 9.2831,
+      "altitude": 1219,
+      "speed": 107.39232083171285,
+      "timestampOffsetSeconds": 100
+    },
+    {
+      "lat": 45.5113,
+      "lon": 9.2835,
+      "altitude": 1219,
+      "speed": 83.84519483498346,
+      "timestampOffsetSeconds": 101
+    },
+    {
+      "lat": 45.512,
+      "lon": 9.2841,
+      "altitude": 1219,
+      "speed": 90.79836051548007,
+      "timestampOffsetSeconds": 102
+    },
+    {
+      "lat": 45.5127,
+      "lon": 9.2846,
+      "altitude": 1219,
+      "speed": 87.04258817488314,
+      "timestampOffsetSeconds": 103
+    },
+    {
+      "lat": 45.5137,
+      "lon": 9.2855,
+      "altitude": 1219,
+      "speed": 65.73080950142058,
+      "timestampOffsetSeconds": 105
+    },
+    {
+      "lat": 45.5145,
+      "lon": 9.2863,
+      "altitude": 1219,
+      "speed": 108.62200674441617,
+      "timestampOffsetSeconds": 106
+    },
+    {
+      "lat": 45.5152,
+      "lon": 9.2871,
+      "altitude": 1219,
+      "speed": 99.71955688970384,
+      "timestampOffsetSeconds": 107
+    },
+    {
+      "lat": 45.5155,
+      "lon": 9.2875,
+      "altitude": 1219,
+      "speed": 45.65238345317887,
+      "timestampOffsetSeconds": 108
+    },
+    {
+      "lat": 45.5164,
+      "lon": 9.2888,
+      "altitude": 1219,
+      "speed": 142.38953558760696,
+      "timestampOffsetSeconds": 109
+    },
+    {
+      "lat": 45.517,
+      "lon": 9.2896,
+      "altitude": 1219,
+      "speed": 91.30374603775326,
+      "timestampOffsetSeconds": 110
+    },
+    {
+      "lat": 45.5173,
+      "lon": 9.2901,
+      "altitude": 1219,
+      "speed": 51.2877037491367,
+      "timestampOffsetSeconds": 111
+    },
+    {
+      "lat": 45.5184,
+      "lon": 9.2923,
+      "altitude": 1219,
+      "speed": 105.28723364850349,
+      "timestampOffsetSeconds": 113
+    },
+    {
+      "lat": 45.5188,
+      "lon": 9.2934,
+      "altitude": 1219,
+      "speed": 96.55719210409171,
+      "timestampOffsetSeconds": 114
+    },
+    {
+      "lat": 45.5192,
+      "lon": 9.2944,
+      "altitude": 1219,
+      "speed": 89.71316915707014,
+      "timestampOffsetSeconds": 115
+    },
+    {
+      "lat": 45.5196,
+      "lon": 9.2955,
+      "altitude": 1219,
+      "speed": 96.55611057251063,
+      "timestampOffsetSeconds": 116
+    },
+    {
+      "lat": 45.52,
+      "lon": 9.2969,
+      "altitude": 1219,
+      "speed": 117.79418804463549,
+      "timestampOffsetSeconds": 117
+    },
+    {
+      "lat": 45.5203,
+      "lon": 9.298,
+      "altitude": 1219,
+      "speed": 91.96404115026833,
+      "timestampOffsetSeconds": 118
+    },
+    {
+      "lat": 45.5206,
+      "lon": 9.2993,
+      "altitude": 1219,
+      "speed": 106.63411526608266,
+      "timestampOffsetSeconds": 119
+    },
+    {
+      "lat": 45.5207,
+      "lon": 9.3003,
+      "altitude": 1219,
+      "speed": 78.69847492535641,
+      "timestampOffsetSeconds": 120
+    },
+    {
+      "lat": 45.5209,
+      "lon": 9.3017,
+      "altitude": 1219,
+      "speed": 111.31635296567181,
+      "timestampOffsetSeconds": 121
+    },
+    {
+      "lat": 45.521,
+      "lon": 9.3028,
+      "altitude": 1524,
+      "speed": 86.41777056797805,
+      "timestampOffsetSeconds": 122
+    },
+    {
+      "lat": 45.5211,
+      "lon": 9.3041,
+      "altitude": 1524,
+      "speed": 101.88950298606088,
+      "timestampOffsetSeconds": 123
+    },
+    {
+      "lat": 45.5211,
+      "lon": 9.3055,
+      "altitude": 1524,
+      "speed": 109.0716787298866,
+      "timestampOffsetSeconds": 124
+    },
+    {
+      "lat": 45.5211,
+      "lon": 9.3068,
+      "altitude": 1524,
+      "speed": 101.28084453509116,
+      "timestampOffsetSeconds": 125
+    },
+    {
+      "lat": 45.521,
+      "lon": 9.3081,
+      "altitude": 1524,
+      "speed": 101.88950298592331,
+      "timestampOffsetSeconds": 126
+    },
+    {
+      "lat": 45.5208,
+      "lon": 9.3094,
+      "altitude": 1524,
+      "speed": 103.6940445049798,
+      "timestampOffsetSeconds": 127
+    },
+    {
+      "lat": 45.5206,
+      "lon": 9.3108,
+      "altitude": 1524,
+      "speed": 111.31654291698224,
+      "timestampOffsetSeconds": 128
+    },
+    {
+      "lat": 45.5204,
+      "lon": 9.3121,
+      "altitude": 1524,
+      "speed": 103.69474779896261,
+      "timestampOffsetSeconds": 129
+    },
+    {
+      "lat": 45.5201,
+      "lon": 9.3132,
+      "altitude": 1524,
+      "speed": 91.96389920788248,
+      "timestampOffsetSeconds": 130
+    },
+    {
+      "lat": 45.5197,
+      "lon": 9.3145,
+      "altitude": 1524,
+      "speed": 110.61888134223649,
+      "timestampOffsetSeconds": 131
+    },
+    {
+      "lat": 45.5196,
+      "lon": 9.3151,
+      "altitude": 1524,
+      "speed": 48.050507317194764,
+      "timestampOffsetSeconds": 132
+    },
+    {
+      "lat": 45.5189,
+      "lon": 9.3169,
+      "altitude": 1524,
+      "speed": 160.39222422535764,
+      "timestampOffsetSeconds": 133
+    },
+    {
+      "lat": 45.5184,
+      "lon": 9.3183,
+      "altitude": 1524,
+      "speed": 122.42853066043975,
+      "timestampOffsetSeconds": 134
+    },
+    {
+      "lat": 45.5178,
+      "lon": 9.3195,
+      "altitude": 1524,
+      "speed": 114.8584622175774,
+      "timestampOffsetSeconds": 135
+    },
+    {
+      "lat": 45.5172,
+      "lon": 9.3208,
+      "altitude": 1524,
+      "speed": 121.28591997628882,
+      "timestampOffsetSeconds": 136
+    },
+    {
+      "lat": 45.5169,
+      "lon": 9.3212,
+      "altitude": 1524,
+      "speed": 45.65174068359766,
+      "timestampOffsetSeconds": 137
+    },
+    {
+      "lat": 45.5162,
+      "lon": 9.3224,
+      "altitude": 1524,
+      "speed": 121.6565183125542,
+      "timestampOffsetSeconds": 138
+    },
+    {
+      "lat": 45.5154,
+      "lon": 9.3238,
+      "altitude": 1524,
+      "speed": 140.75521992979444,
+      "timestampOffsetSeconds": 139
+    },
+    {
+      "lat": 45.5145,
+      "lon": 9.325,
+      "altitude": 1524,
+      "speed": 136.95760407218677,
+      "timestampOffsetSeconds": 140
+    },
+    {
+      "lat": 45.5138,
+      "lon": 9.3259,
+      "altitude": 1524,
+      "speed": 104.76732443080766,
+      "timestampOffsetSeconds": 141
+    },
+    {
+      "lat": 45.5117,
+      "lon": 9.3287,
+      "altitude": 1524,
+      "speed": 106.52452181090001,
+      "timestampOffsetSeconds": 144
+    },
+    {
+      "lat": 45.5104,
+      "lon": 9.3303,
+      "altitude": 1524,
+      "speed": 95.44592040326641,
+      "timestampOffsetSeconds": 146
+    },
+    {
+      "lat": 45.5059,
+      "lon": 9.3354,
+      "altitude": 1828,
+      "speed": 127.8003345284325,
+      "timestampOffsetSeconds": 151
+    },
+    {
+      "lat": 45.4809,
+      "lon": 9.3625,
+      "altitude": 1828,
+      "speed": 129.31039710189174,
+      "timestampOffsetSeconds": 178
+    },
+    {
+      "lat": 45.4605,
+      "lon": 9.3845,
+      "altitude": 2438,
+      "speed": 142.20174605430725,
+      "timestampOffsetSeconds": 198
+    },
+    {
+      "lat": 45.4378,
+      "lon": 9.4093,
+      "altitude": 2743,
+      "speed": 144.5559485920487,
+      "timestampOffsetSeconds": 220
+    },
+    {
+      "lat": 45.4154,
+      "lon": 9.4338,
+      "altitude": 3048,
+      "speed": 156.99919794653724,
+      "timestampOffsetSeconds": 240
+    },
+    {
+      "lat": 45.394,
+      "lon": 9.4573,
+      "altitude": 3352,
+      "speed": 158.14215086137278,
+      "timestampOffsetSeconds": 259
+    },
+    {
+      "lat": 45.3712,
+      "lon": 9.4822,
+      "altitude": 3657,
+      "speed": 159.75976379693952,
+      "timestampOffsetSeconds": 279
+    },
+    {
+      "lat": 45.3473,
+      "lon": 9.5085,
+      "altitude": 3962,
+      "speed": 167.96674850872128,
+      "timestampOffsetSeconds": 299
+    },
+    {
+      "lat": 45.3201,
+      "lon": 9.5384,
+      "altitude": 3962,
+      "speed": 166.18790047176148,
+      "timestampOffsetSeconds": 322
+    },
+    {
+      "lat": 45.2844,
+      "lon": 9.5775,
+      "altitude": 4572,
+      "speed": 178.9632032303377,
+      "timestampOffsetSeconds": 350
+    },
+    {
+      "lat": 45.2531,
+      "lon": 9.6117,
+      "altitude": 4876,
+      "speed": 182.9363855710942,
+      "timestampOffsetSeconds": 374
+    },
+    {
+      "lat": 45.2218,
+      "lon": 9.6461,
+      "altitude": 5181,
+      "speed": 183.37249361157114,
+      "timestampOffsetSeconds": 398
+    },
+    {
+      "lat": 45.1851,
+      "lon": 9.686,
+      "altitude": 5486,
+      "speed": 190.3917160109821,
+      "timestampOffsetSeconds": 425
+    },
+    {
+      "lat": 45.1505,
+      "lon": 9.7238,
+      "altitude": 5791,
+      "speed": 194.25192081934688,
+      "timestampOffsetSeconds": 450
+    },
+    {
+      "lat": 45.1203,
+      "lon": 9.7567,
+      "altitude": 6096,
+      "speed": 201.67522101514646,
+      "timestampOffsetSeconds": 471
+    },
+    {
+      "lat": 45.0798,
+      "lon": 9.8022,
+      "altitude": 6400,
+      "speed": 191.58540351546657,
+      "timestampOffsetSeconds": 501
+    },
+    {
+      "lat": 45.039,
+      "lon": 9.85,
+      "altitude": 6705,
+      "speed": 210.31461510839793,
+      "timestampOffsetSeconds": 529
+    },
+    {
+      "lat": 44.9967,
+      "lon": 9.8992,
+      "altitude": 7010,
+      "speed": 202.97450738881554,
+      "timestampOffsetSeconds": 559
+    },
+    {
+      "lat": 44.9533,
+      "lon": 9.9495,
+      "altitude": 7315,
+      "speed": 208.01703960108662,
+      "timestampOffsetSeconds": 589
+    },
+    {
+      "lat": 44.9032,
+      "lon": 10.0075,
+      "altitude": 7620,
+      "speed": 205.80037604362923,
+      "timestampOffsetSeconds": 624
+    },
+    {
+      "lat": 44.8371,
+      "lon": 10.084,
+      "altitude": 7924,
+      "speed": 216.04752110362344,
+      "timestampOffsetSeconds": 668
+    },
+    {
+      "lat": 44.7806,
+      "lon": 10.1491,
+      "altitude": 8229,
+      "speed": 219.3103244440721,
+      "timestampOffsetSeconds": 705
+    },
+    {
+      "lat": 44.7247,
+      "lon": 10.2135,
+      "altitude": 8229,
+      "speed": 223.08359932709962,
+      "timestampOffsetSeconds": 741
+    },
+    {
+      "lat": 44.6807,
+      "lon": 10.264,
+      "altitude": 8839,
+      "speed": 217.72513083898318,
+      "timestampOffsetSeconds": 770
+    },
+    {
+      "lat": 44.6183,
+      "lon": 10.3356,
+      "altitude": 9144,
+      "speed": 229.66200138314858,
+      "timestampOffsetSeconds": 809
+    },
+    {
+      "lat": 44.5396,
+      "lon": 10.4254,
+      "altitude": 9448,
+      "speed": 230.1390448594304,
+      "timestampOffsetSeconds": 858
+    },
+    {
+      "lat": 44.4573,
+      "lon": 10.5191,
+      "altitude": 9753,
+      "speed": 240.5867510543229,
+      "timestampOffsetSeconds": 907
+    },
+    {
+      "lat": 44.3477,
+      "lon": 10.6433,
+      "altitude": 10058,
+      "speed": 245.00602576058972,
+      "timestampOffsetSeconds": 971
+    },
+    {
+      "lat": 44.2286,
+      "lon": 10.7779,
+      "altitude": 10058,
+      "speed": 254.2449276455156,
+      "timestampOffsetSeconds": 1038
+    },
+    {
+      "lat": 44.1051,
+      "lon": 10.9373,
+      "altitude": 10058,
+      "speed": 256.36183951103305,
+      "timestampOffsetSeconds": 1111
+    },
+    {
+      "lat": 44.0929,
+      "lon": 10.9523,
+      "altitude": 10058,
+      "speed": 258.5291846080598,
+      "timestampOffsetSeconds": 1118
+    },
+    {
+      "lat": 44.0824,
+      "lon": 10.964,
+      "altitude": 10058,
+      "speed": 249.24260070408522,
+      "timestampOffsetSeconds": 1124
+    },
+    {
+      "lat": 44.0713,
+      "lon": 10.9755,
+      "altitude": 10058,
+      "speed": 256.43595812647715,
+      "timestampOffsetSeconds": 1130
+    },
+    {
+      "lat": 43.8742,
+      "lon": 11.156,
+      "altitude": 10058,
+      "speed": 249.98321251114126,
+      "timestampOffsetSeconds": 1235
+    },
+    {
+      "lat": 43.8617,
+      "lon": 11.1682,
+      "altitude": 10058,
+      "speed": 242.79104282560834,
+      "timestampOffsetSeconds": 1242
+    },
+    {
+      "lat": 43.8526,
+      "lon": 11.1779,
+      "altitude": 10058,
+      "speed": 255.24626963796294,
+      "timestampOffsetSeconds": 1247
+    },
+    {
+      "lat": 43.8458,
+      "lon": 11.1857,
+      "altitude": 10058,
+      "speed": 245.32543351165413,
+      "timestampOffsetSeconds": 1251
+    },
+    {
+      "lat": 42.1852,
+      "lon": 13.3325,
+      "altitude": 9753,
+      "speed": 250.56007659748124,
+      "timestampOffsetSeconds": 2265
+    },
+    {
+      "lat": 42.1268,
+      "lon": 13.4057,
+      "altitude": 9448,
+      "speed": 246.23366481518457,
+      "timestampOffsetSeconds": 2301
+    },
+    {
+      "lat": 42.0791,
+      "lon": 13.4656,
+      "altitude": 9144,
+      "speed": 249.97823354482765,
+      "timestampOffsetSeconds": 2330
+    },
+    {
+      "lat": 42.0319,
+      "lon": 13.5245,
+      "altitude": 8839,
+      "speed": 246.72266937352677,
+      "timestampOffsetSeconds": 2359
+    },
+    {
+      "lat": 41.9826,
+      "lon": 13.5861,
+      "altitude": 8229,
+      "speed": 233.7618516743578,
+      "timestampOffsetSeconds": 2391
+    },
+    {
+      "lat": 41.936,
+      "lon": 13.644,
+      "altitude": 8229,
+      "speed": 235.1609528194735,
+      "timestampOffsetSeconds": 2421
+    },
+    {
+      "lat": 41.8867,
+      "lon": 13.7052,
+      "altitude": 7924,
+      "speed": 233.22178087028138,
+      "timestampOffsetSeconds": 2453
+    },
+    {
+      "lat": 41.8396,
+      "lon": 13.7635,
+      "altitude": 7620,
+      "speed": 229.77565991584765,
+      "timestampOffsetSeconds": 2484
+    },
+    {
+      "lat": 41.7901,
+      "lon": 13.8248,
+      "altitude": 7315,
+      "speed": 226.97718006032034,
+      "timestampOffsetSeconds": 2517
+    },
+    {
+      "lat": 41.7574,
+      "lon": 13.8652,
+      "altitude": 7010,
+      "speed": 224.73694481395694,
+      "timestampOffsetSeconds": 2539
+    },
+    {
+      "lat": 41.7291,
+      "lon": 13.9,
+      "altitude": 6705,
+      "speed": 224.7718310831284,
+      "timestampOffsetSeconds": 2558
+    },
+    {
+      "lat": 41.7065,
+      "lon": 13.9279,
+      "altitude": 6400,
+      "speed": 227.8165315477545,
+      "timestampOffsetSeconds": 2573
+    },
+    {
+      "lat": 41.6854,
+      "lon": 13.9538,
+      "altitude": 6096,
+      "speed": 227.3292103591728,
+      "timestampOffsetSeconds": 2587
+    },
+    {
+      "lat": 41.6635,
+      "lon": 13.9807,
+      "altitude": 5791,
+      "speed": 220.31944526976955,
+      "timestampOffsetSeconds": 2602
+    },
+    {
+      "lat": 41.6399,
+      "lon": 14.0098,
+      "altitude": 5486,
+      "speed": 223.0121728507634,
+      "timestampOffsetSeconds": 2618
+    },
+    {
+      "lat": 41.6317,
+      "lon": 14.02,
+      "altitude": 5486,
+      "speed": 207.49337754166228,
+      "timestampOffsetSeconds": 2624
+    },
+    {
+      "lat": 41.619,
+      "lon": 14.0372,
+      "altitude": 5181,
+      "speed": 223.278438611613,
+      "timestampOffsetSeconds": 2633
+    },
+    {
+      "lat": 41.598,
+      "lon": 14.0672,
+      "altitude": 4876,
+      "speed": 213.5429806604858,
+      "timestampOffsetSeconds": 2649
+    },
+    {
+      "lat": 41.5762,
+      "lon": 14.0989,
+      "altitude": 4572,
+      "speed": 210.67325440138393,
+      "timestampOffsetSeconds": 2666
+    },
+    {
+      "lat": 41.5657,
+      "lon": 14.1138,
+      "altitude": 4572,
+      "speed": 212.85107605475025,
+      "timestampOffsetSeconds": 2674
+    },
+    {
+      "lat": 41.5617,
+      "lon": 14.1186,
+      "altitude": 4572,
+      "speed": 199.25141813071892,
+      "timestampOffsetSeconds": 2677
+    },
+    {
+      "lat": 41.5601,
+      "lon": 14.1204,
+      "altitude": 4572,
+      "speed": 232.55455264328276,
+      "timestampOffsetSeconds": 2678
+    },
+    {
+      "lat": 41.5589,
+      "lon": 14.1217,
+      "altitude": 4572,
+      "speed": 171.76781865481115,
+      "timestampOffsetSeconds": 2679
+    },
+    {
+      "lat": 41.5559,
+      "lon": 14.1245,
+      "altitude": 4572,
+      "speed": 203.44365470683044,
+      "timestampOffsetSeconds": 2681
+    },
+    {
+      "lat": 41.555,
+      "lon": 14.1254,
+      "altitude": 4572,
+      "speed": 124.99313482652339,
+      "timestampOffsetSeconds": 2682
+    },
+    {
+      "lat": 41.5526,
+      "lon": 14.1272,
+      "altitude": 4572,
+      "speed": 306.026707724111,
+      "timestampOffsetSeconds": 2683
+    },
+    {
+      "lat": 41.551,
+      "lon": 14.1284,
+      "altitude": 4572,
+      "speed": 204.01931728342205,
+      "timestampOffsetSeconds": 2684
+    },
+    {
+      "lat": 41.548,
+      "lon": 14.1304,
+      "altitude": 3962,
+      "speed": 186.39921936547836,
+      "timestampOffsetSeconds": 2686
+    },
+    {
+      "lat": 41.5474,
+      "lon": 14.1308,
+      "altitude": 3962,
+      "speed": 74.56010150858246,
+      "timestampOffsetSeconds": 2687
+    },
+    {
+      "lat": 41.5449,
+      "lon": 14.1321,
+      "altitude": 3962,
+      "speed": 298.2974293784215,
+      "timestampOffsetSeconds": 2688
+    },
+    {
+      "lat": 41.5416,
+      "lon": 14.1337,
+      "altitude": 3962,
+      "speed": 195.17857168079135,
+      "timestampOffsetSeconds": 2690
+    },
+    {
+      "lat": 41.54,
+      "lon": 14.1344,
+      "altitude": 3962,
+      "speed": 187.20786678695325,
+      "timestampOffsetSeconds": 2691
+    },
+    {
+      "lat": 41.5383,
+      "lon": 14.135,
+      "altitude": 3962,
+      "speed": 195.51636098943052,
+      "timestampOffsetSeconds": 2692
+    },
+    {
+      "lat": 41.533,
+      "lon": 14.1365,
+      "altitude": 3962,
+      "speed": 200.80431851394061,
+      "timestampOffsetSeconds": 2695
+    },
+    {
+      "lat": 41.531,
+      "lon": 14.1369,
+      "altitude": 3962,
+      "speed": 224.86849824239314,
+      "timestampOffsetSeconds": 2696
+    },
+    {
+      "lat": 41.5285,
+      "lon": 14.1372,
+      "altitude": 3962,
+      "speed": 139.55337336432544,
+      "timestampOffsetSeconds": 2698
+    },
+    {
+      "lat": 41.5276,
+      "lon": 14.1374,
+      "altitude": 3962,
+      "speed": 101.45085015220491,
+      "timestampOffsetSeconds": 2699
+    },
+    {
+      "lat": 41.522,
+      "lon": 14.1377,
+      "altitude": 3962,
+      "speed": 207.73073879862696,
+      "timestampOffsetSeconds": 2702
+    },
+    {
+      "lat": 41.5203,
+      "lon": 14.1378,
+      "altitude": 3962,
+      "speed": 189.21461691519207,
+      "timestampOffsetSeconds": 2703
+    },
+    {
+      "lat": 41.5152,
+      "lon": 14.1379,
+      "altitude": 3962,
+      "speed": 189.05174638670164,
+      "timestampOffsetSeconds": 2706
+    },
+    {
+      "lat": 41.4777,
+      "lon": 14.1367,
+      "altitude": 3962,
+      "speed": 173.79196965352045,
+      "timestampOffsetSeconds": 2730
+    },
+    {
+      "lat": 41.4162,
+      "lon": 14.1334,
+      "altitude": 3657,
+      "speed": 166.92724630088077,
+      "timestampOffsetSeconds": 2771
+    },
+    {
+      "lat": 41.3904,
+      "lon": 14.1321,
+      "altitude": 3962,
+      "speed": 159.49318417211464,
+      "timestampOffsetSeconds": 2789
+    },
+    {
+      "lat": 41.3892,
+      "lon": 14.132,
+      "altitude": 3657,
+      "speed": 133.69442978740864,
+      "timestampOffsetSeconds": 2790
+    },
+    {
+      "lat": 41.388,
+      "lon": 14.132,
+      "altitude": 3962,
+      "speed": 133.4339119739496,
+      "timestampOffsetSeconds": 2791
+    },
+    {
+      "lat": 41.3854,
+      "lon": 14.1318,
+      "altitude": 3657,
+      "speed": 144.79394020732505,
+      "timestampOffsetSeconds": 2793
+    },
+    {
+      "lat": 41.3238,
+      "lon": 14.1286,
+      "altitude": 3352,
+      "speed": 145.84708574817734,
+      "timestampOffsetSeconds": 2840
+    },
+    {
+      "lat": 41.2743,
+      "lon": 14.127,
+      "altitude": 3048,
+      "speed": 144.88872405897553,
+      "timestampOffsetSeconds": 2878
+    },
+    {
+      "lat": 41.2555,
+      "lon": 14.1267,
+      "altitude": 3048,
+      "speed": 139.37433308087162,
+      "timestampOffsetSeconds": 2893
+    },
+    {
+      "lat": 41.2524,
+      "lon": 14.127,
+      "altitude": 3048,
+      "speed": 172.80768031746751,
+      "timestampOffsetSeconds": 2895
+    },
+    {
+      "lat": 41.2502,
+      "lon": 14.1274,
+      "altitude": 3048,
+      "speed": 123.45189188530092,
+      "timestampOffsetSeconds": 2897
+    },
+    {
+      "lat": 41.249,
+      "lon": 14.1276,
+      "altitude": 3048,
+      "speed": 134.47741762996122,
+      "timestampOffsetSeconds": 2898
+    },
+    {
+      "lat": 41.2449,
+      "lon": 14.1287,
+      "altitude": 3048,
+      "speed": 155.02747687499007,
+      "timestampOffsetSeconds": 2901
+    },
+    {
+      "lat": 41.2438,
+      "lon": 14.1292,
+      "altitude": 3048,
+      "speed": 129.2609440377229,
+      "timestampOffsetSeconds": 2902
+    },
+    {
+      "lat": 41.2424,
+      "lon": 14.1296,
+      "altitude": 3048,
+      "speed": 159.22481405957808,
+      "timestampOffsetSeconds": 2903
+    },
+    {
+      "lat": 41.2381,
+      "lon": 14.1313,
+      "altitude": 3048,
+      "speed": 124.70480633255593,
+      "timestampOffsetSeconds": 2907
+    },
+    {
+      "lat": 41.2324,
+      "lon": 14.1338,
+      "altitude": 2743,
+      "speed": 166.84911173529622,
+      "timestampOffsetSeconds": 2911
+    },
+    {
+      "lat": 41.1726,
+      "lon": 14.1621,
+      "altitude": 2438,
+      "speed": 141.1678453883093,
+      "timestampOffsetSeconds": 2961
+    },
+    {
+      "lat": 41.1706,
+      "lon": 14.1636,
+      "altitude": 2438,
+      "speed": 127.69145586598695,
+      "timestampOffsetSeconds": 2963
+    },
+    {
+      "lat": 41.1684,
+      "lon": 14.1654,
+      "altitude": 2438,
+      "speed": 143.65210573203842,
+      "timestampOffsetSeconds": 2965
+    },
+    {
+      "lat": 41.1665,
+      "lon": 14.1675,
+      "altitude": 2438,
+      "speed": 137.41808612801384,
+      "timestampOffsetSeconds": 2967
+    },
+    {
+      "lat": 41.1647,
+      "lon": 14.1697,
+      "altitude": 2438,
+      "speed": 135.99167496307737,
+      "timestampOffsetSeconds": 2969
+    },
+    {
+      "lat": 41.1631,
+      "lon": 14.172,
+      "altitude": 2438,
+      "speed": 131.0747385889041,
+      "timestampOffsetSeconds": 2971
+    },
+    {
+      "lat": 41.1624,
+      "lon": 14.1732,
+      "altitude": 2438,
+      "speed": 127.08137762601382,
+      "timestampOffsetSeconds": 2972
+    },
+    {
+      "lat": 41.1615,
+      "lon": 14.1747,
+      "altitude": 2438,
+      "speed": 160.57061026413308,
+      "timestampOffsetSeconds": 2973
+    },
+    {
+      "lat": 41.1606,
+      "lon": 14.1764,
+      "altitude": 2438,
+      "speed": 173.97858583041253,
+      "timestampOffsetSeconds": 2974
+    },
+    {
+      "lat": 41.157,
+      "lon": 14.1842,
+      "altitude": 2438,
+      "speed": 127.65454084780066,
+      "timestampOffsetSeconds": 2980
+    },
+    {
+      "lat": 41.1519,
+      "lon": 14.1964,
+      "altitude": 2438,
+      "speed": 129.80963479817325,
+      "timestampOffsetSeconds": 2989
+    },
+    {
+      "lat": 41.1485,
+      "lon": 14.2048,
+      "altitude": 2438,
+      "speed": 114.07014013273134,
+      "timestampOffsetSeconds": 2996
+    }
+  ]
+}
